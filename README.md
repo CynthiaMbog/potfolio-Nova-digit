@@ -1,0 +1,13 @@
+# Portfolio NOVA DIGIT
+HTML, CSS et JavaScript sans dépendance : rien à installer, facile à héberger.
+
+- **Lancer** : ouvrir `index.html` (ou l'extension Live Server de VS Code).
+- **Textes** : `index.html`. **Couleurs** : début de `css/style.css`.
+- **Coordonnées et formulaire** : `AGENCE` dans `js/data.js`.
+- **Ajouter un projet** : copier le modèle dans `js/data.js`, donner un `id` unique, remplir, puis `published: true`.
+- **Images** : déposer dans `assets/images`, `logos`, `sites` ou `social`, puis indiquer le chemin dans `coverImage`, `gallery` ou `publications`.
+- **Vidéos** : MP4 dans `assets/videos` ou lien YouTube, dans `videoUrl`.
+- **PDF** : Ctrl/Cmd + P, puis « Enregistrer au format PDF ».
+- **Déployer** : glisser le dossier sur app.netlify.com/drop, ou l'importer sur Vercel (sans commande de build).
+- **Aperçu WhatsApp/LinkedIn** : après mise en ligne, mettre l'adresse complète dans `og:image` (`https://votre-site/assets/images/partage.png`).
+- **Mettre à jour** : modifier les fichiers puis redéployer.
