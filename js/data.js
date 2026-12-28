@@ -8,6 +8,12 @@ const AGENCE = {
 const social = (id, client, extra) => ({ id, client, title: client, category: "facebook",
   role: "Création de la page et des contenus publiés", published: true, ...extra });
 const PROJETS = [
+  { id: "safad-livret", published: true, category: "graphisme", title: "SAFAD Transit — livret professionnel",
+    client: "SAFAD Transit SARL", sector: "Transport, transit et logistique",
+    description: "Un livret de présentation de 12 pages conçu pour mettre en valeur l’entreprise, ses services et ses engagements.",
+    role: "Conception graphique et réalisation du livret", services: ["Présentation de l’entreprise", "Mise en page", "Supports de communication"],
+    date: "2026", visitLabel: "Consulter le livret",
+    projectUrl: "Réalisations/Livret%20professionnel%20SAFAD_20260902_154849_0000.pdf" },
   { id: "safad-site", published: true, category: "site", title: "SAFAD Transit — site vitrine",
     client: "SAFAD Transit SARL", sector: "Transport, transit et logistique",
     description: "Un site vitrine pour présenter l’expertise et les services logistiques de SAFAD Transit.",

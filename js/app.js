@@ -41,7 +41,7 @@ function fiche(p) {
     .map(c => `<dt>${c[0]}</dt><dd>${esc(c[1])}</dd>`).join("")}</dl>${video(p.videoUrl)}
     ${(p.gallery || []).map(img).join("")}
     ${(p.publications || []).map(x => `<article><p>${esc(x.texte)}</p>${x.image ? img(x.image) : ""}${lien(x.url, "Voir la publication originale")}</article>`).join("")}
-    <p>${lien(p.socialPageUrl, p.linkLabel || "Voir la page " + CATS[p.category])}${lien(p.projectUrl, "Visiter le site")}${lien(p.githubUrl, "Voir le code sur GitHub")}</p>`;
+    <p>${lien(p.socialPageUrl, p.linkLabel || "Voir la page " + CATS[p.category])}${lien(p.projectUrl, p.visitLabel || "Visiter le site")}${lien(p.githubUrl, "Voir le code sur GitHub")}</p>`;
   $("#fiche").showModal();
 }
 $("#projets").onclick = e => { const b = e.target.closest("[data-id]"); if (b) fiche(visibles.find(p => p.id === b.dataset.id)); };
