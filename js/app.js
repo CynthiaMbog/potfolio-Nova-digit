@@ -5,11 +5,19 @@ const visibles = PROJETS.filter(p => p.published);
 
 function liste(filtre = "tout") {
   const l = visibles.filter(p => filtre === "tout" || p.category === filtre);
-  $("#projets").innerHTML = l.length ? l.map(p => `<li><button data-id="${esc(p.id)}">
-    <span class="project-art ${esc(p.category)}">${p.coverImage ? `<img src="${esc(p.coverImage)}" alt="" loading="lazy">` : ""}
-      <span>${esc(CATS[p.category])}</span><span class="project-symbol" aria-hidden="true">✳</span></span>
-    <span class="project-copy"><span>${esc(p.client || CATS[p.category])}</span><strong>${esc(p.title)}</strong></span>
-    <span class="project-arrow" aria-hidden="true">↗</span></button></li>`).join("")
+  $("#projets").innerHTML = l.length ? l.map((p, i) => {
+    const url = p.projectUrl || p.socialPageUrl || p.githubUrl;
+    const label = p.visitLabel || (p.projectUrl ? "Visiter le site" : `Voir sur ${CATS[p.category]}`);
+    return `<li>
+      <span class="project-number">${String(i + 1).padStart(2, "0")}</span>
+      <div class="project-copy">
+        <span class="project-client">${esc(p.client || CATS[p.category])} <span class="project-category">${esc(CATS[p.category])}</span></span>
+        <button class="project-title" type="button" data-id="${esc(p.id)}"><strong>${esc(p.title)}</strong><span aria-hidden="true">↗</span></button>
+        <p>${esc(p.description)}</p>
+      </div>
+      ${url ? `<a class="project-visit" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>` : ""}
+    </li>`;
+  }).join("")
     : `<li class="vide">Les réalisations de cette catégorie seront bientôt présentées. <a href="#contact">Demandez-moi des exemples</a>.</li>`;
 }
 $("#filtres").innerHTML = [["tout", "Toutes les réalisations"], ...Object.entries(CATS)]
