@@ -1,6 +1,6 @@
 const $ = s => document.querySelector(s);
 const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const CATS = { facebook: "Facebook", linkedin: "LinkedIn", graphisme: "Création graphique", video: "Vidéos", site: "Sites internet" };
+const CATS = { facebook: "Facebook", tiktok: "TikTok", linkedin: "LinkedIn", graphisme: "Création graphique", video: "Vidéos", site: "Sites internet" };
 const visibles = PROJETS.filter(p => p.published);
 
 function liste(filtre = "tout") {

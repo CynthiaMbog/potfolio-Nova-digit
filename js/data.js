@@ -4,20 +4,28 @@ const AGENCE = {
   linkedin: "", facebook: "",
   formEndpoint: "" // ex. https://formspree.io/f/xxxx ; vide = envoi par e-mail
 };
-// category : facebook | linkedin | graphisme | video | site. published:false = masqué.
+// category : facebook | tiktok | linkedin | graphisme | video | site. published:false = masqué.
 const social = (id, client, extra) => ({ id, client, title: client, category: "facebook",
   role: "Création de la page et des contenus publiés", published: true, ...extra });
 const PROJETS = [
-  { id: "stylemec", published: true, category: "site", title: "StyleMec, boutique en ligne",
-    client: "StyleMec", sector: "Modéliste sur mesure, Bruxelles",
-    description: "Site vitrine et catalogue avec commande par WhatsApp.",
-    context: "Présenter les créations et recevoir les demandes, sans paiement en ligne dans cette première version.",
-    services: ["Accueil", "Boutique et fiches produits", "Sur mesure", "À propos", "Contact"],
-    tools: ["Next.js", "TypeScript", "Tailwind CSS"], role: "",
-    githubUrl: "https://github.com/CynthiaMbog/Boutique-en-ligne-style-mec", projectUrl: "" },
-  social("sal-stays", "SAL Stays", { socialPageUrl: "https://www.tiktok.com/@salstays", linkLabel: "Voir le compte TikTok" }),
-  social("safad", "SAFAD Transit SARL"),
-  social("ml-residence", "ML Residence"),
+  { id: "safad-site", published: true, category: "site", title: "SAFAD Transit — site vitrine",
+    client: "SAFAD Transit SARL", sector: "Transport, transit et logistique",
+    description: "Un site vitrine pour présenter l’expertise et les services logistiques de SAFAD Transit.",
+    services: ["Présentation de l’entreprise", "Services", "Expertise", "Contact"],
+    projectUrl: "https://safad-transit.netlify.app/" },
+  { id: "linda-site", published: true, category: "site", title: "Linda Mbella — univers de mode",
+    client: "Linda Mbella", sector: "Mode et stylisme",
+    description: "Un site qui présente le parcours, la vision et le savoir-faire de la styliste-modéliste Linda Mbella.",
+    services: ["Présentation", "Parcours", "Univers de création", "Contact"],
+    projectUrl: "https://siteweblinda.netlify.app/" },
+  { id: "mahol-makom-site", published: true, category: "site", title: "Mahol Makom — héritage & leadership",
+    client: "Mahol Makom", sector: "Culture et communauté Basa’a",
+    description: "Une plateforme qui met en lumière l’héritage Basa’a, ses figures de leadership et les talents de sa communauté.",
+    services: ["Présentation", "Héritage Basa’a", "Leadership", "Recherche de profils"],
+    projectUrl: "https://site-mahom-ma-nkong.netlify.app/" },
+  social("sal-stays", "SAL Stays", { category: "tiktok", socialPageUrl: "https://www.tiktok.com/@salstays?lang=fr", linkLabel: "Voir le compte TikTok" }),
+  social("safad", "SAFAD Transit SARL", { socialPageUrl: "https://www.facebook.com/profile.php?id=61586964252549", linkLabel: "Voir la page Facebook" }),
+  social("ml-residence", "ML Residence", { socialPageUrl: "https://www.facebook.com/profile.php?id=61558505828542", linkLabel: "Voir la page Facebook" }),
   // Modèle complet à copier :
   { id: "modele", published: false, category: "linkedin", title: "", client: "", sector: "", description: "",
     context: "", objectives: "", role: "", services: [], tools: [], date: "", coverImage: "", gallery: [],
