@@ -1,6 +1,6 @@
 // Tout le contenu du site se modifie ici. Un champ vide n'est jamais affiché.
 const AGENCE = {
-  whatsapp: "32472974766", email: "mbog.cynthiaashley@esprit.tn",
+  whatsapp: "32472974766", email: "cynthiaashleymbog28@gmail.com",
   linkedin: "", facebook: "",
   formEndpoint: "" // ex. https://formspree.io/f/xxxx ; vide = envoi par e-mail
 };

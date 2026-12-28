@@ -49,8 +49,9 @@ $("#fermer").onclick = () => $("#fiche").close();
 $("#fiche").addEventListener("close", () => $("#contenu").innerHTML = "");
 $("#apercu").innerHTML = visibles.map(p => `<li><a href="#realisations">${esc(p.title)}<span>${CATS[p.category]}</span></a></li>`).join("");
 
-$("#liens").innerHTML = lien(AGENCE.whatsapp && "https://wa.me/" + AGENCE.whatsapp, "Écrire sur WhatsApp")
-  + lien("mailto:" + AGENCE.email, "Envoyer un e-mail") + lien(AGENCE.linkedin, "LinkedIn") + lien(AGENCE.facebook, "Facebook");
+const numeroWhatsApp = AGENCE.whatsapp.replace(/^(\d{2})(\d{3})(\d{2})(\d{2})(\d{2})$/, "+$1 $2 $3 $4 $5");
+$("#liens").innerHTML = lien(AGENCE.whatsapp && "https://wa.me/" + AGENCE.whatsapp, "WhatsApp · " + numeroWhatsApp)
+  + lien("mailto:" + AGENCE.email, AGENCE.email) + lien(AGENCE.linkedin, "LinkedIn") + lien(AGENCE.facebook, "Facebook");
 if (!AGENCE.formEndpoint) $("#note").textContent = "Le formulaire ouvre votre messagerie : le message part quand vous l’envoyez depuis celle-ci.";
 $("#form").onsubmit = async e => {
   e.preventDefault(); const d = new FormData(e.target);

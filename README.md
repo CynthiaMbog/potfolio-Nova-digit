@@ -9,6 +9,6 @@ HTML, CSS et JavaScript sans dépendance : rien à installer, facile à héberge
 - **Images** : déposer dans `assets/images`, `logos`, `sites` ou `social`, puis indiquer le chemin dans `coverImage`, `gallery` ou `publications`.
 - **Vidéos** : MP4 dans `assets/videos` ou lien YouTube, dans `videoUrl`.
 - **PDF** : Ctrl/Cmd + P, puis « Enregistrer au format PDF ».
-- **Déployer** : glisser le dossier sur app.netlify.com/drop, ou l'importer sur Vercel (sans commande de build).
+- **Déployer avec Git et Netlify** : lier ce dépôt GitHub à Netlify, choisir la branche `main`, laisser la commande de build vide et définir le dossier de publication à `.`. Chaque push sur `main` publie le site automatiquement.
 - **Aperçu WhatsApp/LinkedIn** : après mise en ligne, mettre l'adresse complète dans `og:image` (`https://votre-site/assets/images/partage.png`).
 - **Mettre à jour** : modifier les fichiers puis redéployer.
