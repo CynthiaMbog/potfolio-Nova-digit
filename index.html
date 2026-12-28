@@ -1,20 +1,138 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NOVA DIGIT, communication digitale et sites internet</title><meta name="description" content="Réseaux sociaux, contenu, design, vidéo et sites internet pour entrepreneurs, PME et marques."><meta property="og:title" content="NOVA DIGIT, communication digitale et sites internet"><meta property="og:description" content="Réseaux sociaux, contenu, design, vidéo et sites internet pour entrepreneurs, PME et marques.">
-<meta property="og:image" content="assets/images/partage.png"><link rel="icon" href="assets/logos/favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body>
-<header><a class="logo" href="#accueil">NOVA DIGIT</a><button id="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('ouvert'))">Menu</button>
-<nav onclick="this.parentNode.classList.remove('ouvert')"><a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#realisations">Réalisations</a><a href="#prestations">Prestations</a><a href="#methode">Méthodologie</a><a href="#contact">Contact</a><a class="btn or" href="#contact">Parlons de votre projet</a></nav></header>
-<main><section id="accueil" class="sombre"><div><h1>Votre image mérite une présence digitale à la hauteur de votre ambition.</h1>
-<p>Communication digitale, gestion des réseaux sociaux, création de contenu et développement web : NOVA DIGIT transforme vos idées en expériences digitales professionnelles.</p>
-<a class="btn or" href="#realisations">Découvrir mes réalisations</a> <a class="btn" href="#contact">Parlons de votre projet</a></div><ul id="apercu"></ul></section>
-<section id="apropos"><h2>Une activité indépendante, un suivi personnel</h2><p>Votre vision, notre expertise digitale. NOVA DIGIT accompagne les entrepreneurs, PME, commerces, marques et porteurs de projets avec des solutions adaptées à leurs besoins. Vous échangez directement avec la personne qui réalise le travail : écoute, compréhension de vos objectifs, créativité, rigueur, cohérence visuelle et respect des délais convenus.</p></section>
-<section id="realisations"><h2>Réalisations</h2><div id="filtres"></div><ul id="projets"></ul></section>
-<section id="prestations"><h2>Prestations</h2><ul class="services"><li><h3>Gestion des réseaux sociaux</h3><p>Je tiens vos pages : calendrier, publications, réponses aux messages.</p><a href="#realisations" data-voir="facebook">Voir les réalisations</a></li><li><h3>Création de contenu</h3><p>Des textes et des visuels pensés pour votre public.</p><a href="#realisations" data-voir="facebook">Voir les réalisations</a></li><li><h3>Design et identité visuelle</h3><p>Logo, flyers, affiches et supports cohérents.</p><a href="#realisations" data-voir="graphisme">Voir les réalisations</a></li><li><h3>Montage vidéo</h3><p>Reels et vidéos courtes pour présenter votre activité.</p><a href="#realisations" data-voir="video">Voir les réalisations</a></li><li><h3>Création de sites internet</h3><p>Un site clair, adapté au téléphone, pour présenter votre offre.</p><a href="#realisations" data-voir="site">Voir les réalisations</a></li><li><h3>Stratégie de communication</h3><p>Des objectifs, des canaux et un rythme réalistes.</p><a href="#realisations" data-voir="linkedin">Voir les réalisations</a></li></ul></section>
-<section id="methode" class="sombre"><h2>Une méthode structurée pour chaque projet</h2><ol><li>Découverte du besoin</li><li>Analyse de l’activité et des objectifs</li><li>Proposition stratégique</li><li>Planification</li><li>Création et production</li><li>Validation par le client</li><li>Publication ou mise en ligne</li><li>Suivi et amélioration</li></ol><p>Chaque prestation est adaptée aux besoins du client.</p></section>
-<section id="contact"><h2>Vous avez un projet ? Construisons votre présence digitale.</h2><p>Vous souhaitez développer votre visibilité, améliorer votre image de marque ou créer votre site internet ? Échangeons sur vos objectifs et les solutions adaptées à votre activité.</p><p id="liens"></p>
-<form id="form"><label>Nom et prénom<input name="Nom" required></label><label>Nom de l’entreprise<input name="Entreprise" required></label><label>Adresse e-mail<input type="email" name="email" required></label><label>Téléphone (facultatif)<input type="tel" name="Téléphone"></label><label>Prestation recherchée<select name="Prestation"><option>Gestion des réseaux sociaux</option><option>Création de contenu</option><option>Design et identité visuelle</option><option>Montage vidéo</option><option>Création de sites internet</option><option>Stratégie de communication</option></select></label><label>Description du projet<textarea name="Projet" rows="5" required></textarea></label><button class="btn or">Envoyer ma demande</button><p id="note" role="status"></p></form></section></main>
-<footer>NOVA DIGIT <a href="#accueil">Retour en haut</a></footer>
-<dialog id="fiche"><button id="fermer">Fermer</button><div id="contenu"></div></dialog>
-<script src="js/data.js"></script><script src="js/app.js"></script>
-<script>document.querySelectorAll("[data-voir]").forEach(a=>a.onclick=()=>document.querySelector(`[data-f="${a.dataset.voir}"]`).click())</script></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Cynthia Ashley Mbog — Social media manager &amp; créatrice digitale</title>
+  <meta name="description" content="Cynthia Ashley Mbog, fondatrice de NOVA DIGIT : stratégie social media, création de contenu, identité visuelle et sites internet.">
+  <meta property="og:title" content="Cynthia Ashley Mbog — NOVA DIGIT">
+  <meta property="og:description" content="Stratégie social media, création de contenu et expériences digitales.">
+  <meta property="og:image" content="assets/images/cynthia-mbog.jpg">
+  <link rel="icon" href="assets/logos/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#accueil" aria-label="NOVA DIGIT — accueil"><span>NOVA</span><i aria-hidden="true">✳</i><span>DIGIT</span></a>
+    <button id="menu" aria-expanded="false" aria-controls="navigation" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('ouvert'))">Menu</button>
+    <nav id="navigation" onclick="if(event.target.closest('a')){this.parentNode.classList.remove('ouvert');document.querySelector('#menu').setAttribute('aria-expanded','false')}">
+      <a href="#apropos">À propos</a>
+      <a href="#prestations">Expertises</a>
+      <a href="#realisations">Projets</a>
+      <a class="button button-small" href="#contact">Parlons de ton projet <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Social media manager &amp; créatrice digitale</p>
+        <h1>Des idées<br>qui font <span class="highlight">du bruit.</span></h1>
+        <p class="hero-intro">J’imagine des marques qui ont du caractère. Stratégie social media, création de contenu et web : donnons à ton projet la présence qu’il mérite.</p>
+        <div class="hero-actions">
+          <a class="button" href="#realisations">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#apropos">Qui suis-je ?</a>
+        </div>
+        <p class="hero-signature">Stratégie. Créativité. Impact.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-orbit" aria-hidden="true"></div>
+        <figure class="portrait-frame">
+          <img src="assets/images/cynthia-mbog.jpg" alt="Portrait professionnel de Cynthia Ashley Mbog" fetchpriority="high">
+          <figcaption class="portrait-caption"><span class="caption-star" aria-hidden="true">✳</span><span><strong>Cynthia Ashley Mbog</strong><small>La créative derrière NOVA DIGIT</small></span><span class="caption-arrow" aria-hidden="true">↗</span></figcaption>
+        </figure>
+        <span class="floating-note">du beau, <em>du sens</em><br>&amp; du résultat !</span>
+      </div>
+      <div class="hero-projects"><span class="hero-projects-label">En vedette</span><ul id="apercu"></ul><a href="#realisations" aria-label="Voir tous les projets">↘</a></div>
+    </section>
+
+    <div class="marquee" aria-label="Social media, création, stratégie, digital">
+      <div class="marquee-track" aria-hidden="true"><span>Social media</span><i>✳</i><span>Création de contenu</span><i>✳</i><span>Stratégie digitale</span><i>✳</i><span>Identité visuelle</span><i>✳</i><span>Social media</span><i>✳</i><span>Création de contenu</span><i>✳</i><span>Stratégie digitale</span><i>✳</i><span>Identité visuelle</span><i>✳</i></div>
+    </div>
+
+    <section id="apropos" class="about section-wrap">
+      <div class="section-kicker"><span>01 /</span> Un peu de moi</div>
+      <div class="about-main">
+        <h2>Enchantée,<br>moi c’est <span class="highlight">Cynthia.</span></h2>
+        <div class="about-copy">
+          <p class="lead">Je transforme les idées ambitieuses en identités digitales <em>inoubliables.</em></p>
+          <p>À travers NOVA DIGIT, j’accompagne les entrepreneurs, PME et marques dans leur communication digitale. Mon approche : comprendre ton histoire, trouver la bonne idée et la raconter avec cohérence — du premier post jusqu’à ton site internet.</p>
+          <a class="text-link" href="#contact">Faisons connaissance <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="about-values"><span>Créativité sans compromis</span><span>Des idées qui ont du sens</span><span>Un accompagnement humain</span></div>
+    </section>
+
+    <section id="prestations" class="expertise section-wrap">
+      <div class="section-heading">
+        <div><div class="section-kicker"><span>02 /</span> Ce que je fais</div><h2>Une idée ?<br><span class="highlight">Je la rends visible.</span></h2></div>
+        <p>Tout ce qu’il faut pour une présence digitale aussi singulière que ton projet.</p>
+      </div>
+      <ul class="services">
+        <li><span class="service-number">01</span><div><h3>Social media management</h3><p>Une stratégie claire et des réseaux qui rassemblent ta communauté.</p><a href="#realisations" data-voir="facebook" aria-label="Voir les projets de social media">↗</a></div></li>
+        <li><span class="service-number">02</span><div><h3>Création de contenu</h3><p>Des textes et des visuels qui racontent ta marque avec justesse.</p><a href="#realisations" data-voir="facebook" aria-label="Voir les projets de création de contenu">↗</a></div></li>
+        <li><span class="service-number">03</span><div><h3>Design &amp; identité visuelle</h3><p>Un univers singulier, pensé pour qu’on te reconnaisse au premier regard.</p><a href="#realisations" data-voir="graphisme" aria-label="Voir les projets de design">↗</a></div></li>
+        <li><span class="service-number">04</span><div><h3>Vidéo &amp; motion</h3><p>Des formats courts qui captent l’attention et font passer ton message.</p><a href="#realisations" data-voir="video" aria-label="Voir les projets vidéo">↗</a></div></li>
+        <li><span class="service-number">05</span><div><h3>Sites internet</h3><p>Des sites beaux, faciles à utiliser et adaptés à tous les écrans.</p><a href="#realisations" data-voir="site" aria-label="Voir les projets de sites internet">↗</a></div></li>
+        <li><span class="service-number">06</span><div><h3>Stratégie de communication</h3><p>Les bons objectifs, les bons canaux, un plan qui te ressemble.</p><a href="#realisations" data-voir="linkedin" aria-label="Voir les projets de stratégie">↗</a></div></li>
+      </ul>
+    </section>
+
+    <section id="realisations" class="work section-wrap">
+      <div class="section-heading">
+        <div><div class="section-kicker"><span>03 /</span> Le portfolio</div><h2>Des projets avec<br><span class="highlight">du caractère.</span></h2></div>
+        <p>Un aperçu des histoires, des marques et des idées que j’ai eu le plaisir de faire rayonner.</p>
+      </div>
+      <div id="filtres" aria-label="Filtrer les réalisations"></div>
+      <ul id="projets"></ul>
+    </section>
+
+    <section id="methode" class="process">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker"><span>04 /</span> Comment ça se passe</div><h2>Bien pensé.<br><span class="highlight">Bien fait.</span></h2></div>
+          <p>Un projet réussi, c’est une bonne idée — et une méthode qui lui donne vie.</p>
+        </div>
+        <ol class="process-steps">
+          <li><span>01</span><h3>On échange</h3><p>On pose les bonnes questions et on comprend tes objectifs.</p></li>
+          <li><span>02</span><h3>On imagine</h3><p>Une direction créative et une stratégie pensées pour toi.</p></li>
+          <li><span>03</span><h3>On crée</h3><p>On donne vie aux idées, avec tes retours à chaque étape.</p></li>
+          <li><span>04</span><h3>On rayonne</h3><p>On publie, on met en ligne, et on fait grandir le projet.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-wrap">
+      <div class="contact-intro">
+        <div class="section-kicker"><span>05 /</span> À toi de jouer</div>
+        <h2>On fait de<br>grandes <span class="highlight">choses ?</span></h2>
+        <p>Une idée en tête, un projet qui mérite de grandir ? J’ai hâte de découvrir ce que tu imagines.</p>
+        <div id="liens" class="contact-links"></div>
+      </div>
+      <form id="form">
+        <label>Ton nom<input name="Nom" autocomplete="name" required></label>
+        <label>Ton entreprise<input name="Entreprise" autocomplete="organization" required></label>
+        <label>Ton adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
+        <label>Ton téléphone <span>(facultatif)</span><input type="tel" name="Téléphone" autocomplete="tel"></label>
+        <label>Tu as besoin de<select name="Prestation"><option>Gestion des réseaux sociaux</option><option>Création de contenu</option><option>Design et identité visuelle</option><option>Montage vidéo</option><option>Création de sites internet</option><option>Stratégie de communication</option></select></label>
+        <label>Parle-moi de ton projet<textarea name="Projet" rows="4" required></textarea></label>
+        <button class="button" type="submit">Envoyer ma demande <span aria-hidden="true">↗</span></button>
+        <p id="note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="logo" href="#accueil"><span>NOVA</span><i aria-hidden="true">✳</i><span>DIGIT</span></a><span>Une présence digitale, en mieux.</span><a href="#accueil">Retour en haut ↑</a><small>© <span id="annee"></span> Cynthia Ashley Mbog</small></footer>
+  <dialog id="fiche"><button id="fermer" class="dialog-close" type="button">Fermer <span aria-hidden="true">×</span></button><div id="contenu"></div></dialog>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.querySelectorAll("[data-voir]").forEach(a => a.onclick = () => document.querySelector(`[data-f="${a.dataset.voir}"]`).click());
+    document.querySelector("#annee").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
